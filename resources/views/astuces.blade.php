@@ -138,7 +138,7 @@
         footer { background: #1B5E20; color: #E0E0E0; padding-top: 50px; margin-top: 60px; }
         .footer-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px; }
         .footer-col h4 { color: white; font-size: 18px; margin-bottom: 20px; border-bottom: 2px solid #FFA000; padding-bottom: 10px; }
-        .footer-col p, .footer-col li { font-size: 14px; line-height: 1.8; color: #BDBD; }
+        .footer-col p, .footer-col li { font-size: 14px; line-height: 1.8; color: #BDBDBD; }
         .footer-col ul { list-style: none; padding: 0; }
         .footer-col a { color: #BDBDBD; text-decoration: none; transition: 0.3s; }
         .footer-col a:hover { color: #FFA000; padding-left: 5px; }
@@ -200,7 +200,7 @@
         <div class="search-box">
             <form action="/recherche" method="GET">
                 <input type="text" name="q" placeholder="Rechercher un produit, une astuce...">
-                <button type="submit">Recher</button>
+                <button type="submit">Rechercher</button>
             </form>
             <span class="close-search" id="closeSearch">✕</span>
         </div>
